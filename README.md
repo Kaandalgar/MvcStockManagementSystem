@@ -54,43 +54,43 @@ A web-based stock tracking and sales management system developed with ASP.NET MV
 
 ### Category List
 
-![Category List](images/category-list.png)
+![Category List](İmages/category-list.png)
 
 ### Add Category
 
-![Add Category](images/category-create.png)
+![Add Category](İmages/category-create.png)
 
 ### Update Category
 
-![Update Category](images/category-update.png)
+![Update Category](İmages/category-update.png)
 
 ### Product List
 
-![Product List](images/product-list.png)
+![Product List](İmages/product-list.png)
 
 ### Add Product
 
-![Add Product](images/product-create.png)
+![Add Product](İmages/product-create.png)
 
 ### Update Product
 
-![Update Product](images/product-update.png)
+![Update Product](İmages/product-update.png)
 
 ### Customer List
 
-![Customer List](images/customer-list.png)
+![Customer List](İmages/customer-list.png)
 
 ### Add Customer
 
-![Add Customer](images/customer-create.png)
+![Add Customer](İmages/customer-create.png)
 
 ### Update Customer
 
-![Update Customer](images/customer-update.png)
+![Update Customer](İmages/customer-update.png)
 
 ### Sales Form
 
-![Sales Form](images/sales-modal.png)
+![Sales Form](İmages/sales-modal.png)
 
 ## 📚 What I Learned
 
